@@ -2,10 +2,13 @@ package com.example.chatbot.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val Purple80 = Color(0xFFD0BCFF)
-val PurpleGrey80 = Color(0xFFCCC2DC)
-val Pink80 = Color(0xFFEFB8C8)
+// Dark Light-Purple Theme Colors
+val ChatBackgroundDark = Color(0xFF000000) // Pure Black like the image
+val UserBubbleLightPurple = Color(0xFFD1C4E9) // Light Purple
+val InputBackgroundDark = Color(0xFF1E1E1E) // Dark Gray for Pill
+val IconTintDark = Color(0xFFE0E0E0)
+val TextPrimaryWhite = Color(0xFFFFFFFF)
+val TextSecondaryGray = Color(0xFFAAAAAA)
 
-val Purple40 = Color(0xFF6650a4)
-val PurpleGrey40 = Color(0xFF625b71)
-val Pink40 = Color(0xFF7D5260)
+val DeepPurple = Color(0xFF673AB7) // Fallbacks
+val LightPurple = Color(0xFFE1BEE7)
