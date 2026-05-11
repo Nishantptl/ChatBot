@@ -7,6 +7,7 @@ import androidx.room.PrimaryKey
 data class Message(
     @PrimaryKey(autoGenerate = true)
     val id: Int = 0,
+    val conversationId: Int,
     val text: String,
     val timestamp: Long = System.currentTimeMillis(),
     val isFromUser: Boolean

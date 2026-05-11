@@ -21,7 +21,7 @@ object DatabaseModule {
             app,
             ChatDatabase::class.java,
             "chat_db"
-        ).build()
+        ).fallbackToDestructiveMigration().build()
     }
 
     @Provides
